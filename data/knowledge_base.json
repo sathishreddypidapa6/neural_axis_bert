@@ -1,0 +1,34 @@
+{
+  "services": [
+    {
+      "name": "Full Data Pipeline Build",
+      "description": "End-to-end data ingestion, transformation, warehousing, orchestration, and analytics pipeline setup.",
+      "budget_range_usd": [15000, 80000]
+    },
+    {
+      "name": "AI Support Automation",
+      "description": "Customer support chatbot, workflow automation, and LLM-powered support systems.",
+      "budget_range_usd": [8000, 20000]
+    },
+    {
+      "name": "Sales Copilot Deployment",
+      "description": "AI assistant for sales enablement, CRM assistance, lead intelligence, and workflow support.",
+      "budget_range_usd": [10000, 35000]
+    },
+    {
+      "name": "Custom RAG Implementation",
+      "description": "Retrieval-augmented generation systems using enterprise knowledge bases and LLM orchestration.",
+      "budget_range_usd": [12000, 50000]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long do projects take?",
+      "a": "Typical delivery ranges from 2 to 12 weeks depending on scope."
+    },
+    {
+      "q": "Do you offer discovery calls?",
+      "a": "Yes, discovery calls are available after intake review."
+    }
+  ]
+}
